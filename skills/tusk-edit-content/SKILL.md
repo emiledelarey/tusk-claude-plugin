@@ -1,6 +1,6 @@
 ---
 name: tusk-edit-content
-description: Change the text on a Tusk-connected website and publish it. Use when the user asks to update, rewrite or fix copy on a site managed in Tusk CMS ("change the hero headline on suntex", "fix the typo on the about page", "update the opening hours") rather than editing the code.
+description: Change the text on a Tusk-connected website and publish it. Use when the user asks to update, rewrite or fix copy on a site managed in Tusk CMS ("change the hero headline on acme-bakery", "fix the typo on the about page", "update the opening hours") rather than editing the code.
 ---
 
 # Edit a Tusk site's text
